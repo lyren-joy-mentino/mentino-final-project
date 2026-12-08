@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LYVIEVELLE</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sanchez:ital@0;1&display=swap" rel="stylesheet" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-[#FFFAF8] text-[#59424D] leading-relaxed">
+
+    <input type="radio" name="page-step" id="stage-gift" hidden checked />
+    <input type="radio" name="page-step" id="stage-mirror" hidden />
+    <input type="radio" name="page-step" id="stage-portfolio" hidden />
+
+    <!-- gift page -->
+    <section class="gift-screen plaid-bg min-h-screen w-full relative overflow-hidden flex-col items-center justify-center px-5 py-10" id="intro">
+
+        <img src="images/deco-lilies.png" alt="Lilies Decoration" class="absolute left-4 top-10 w-40 opacity-70 pointer-events-none" />
+
+        <img src="images/my-melody.png" alt="My Melody Decoration" class="absolute right-6 bottom-6 w-36 opacity-75 pointer-events-none" />
+
+        <div class="absolute top-7 left-0 right-0 text-center text-xs tracking-widest text-[#8f6374]">
+            A GIFT—ABOVE &amp; BEYOND. <span class="text-[#A85F7C] ml-1">ꪮৎ</span>
+        </div>
+
+        <div class="relative z-10 text-center max-w-2xl flex flex-col items-center">
+
+            <p class="text-xs tracking-widest uppercase mb-8 text-[#A85F7C]">
+                A LITTLE WORLD, WRAPPED IN PINK.
+            </p>
+
+            <h1 class="font-heading font-medium text-6xl md:text-7xl text-[#A85F7C] mt-4 tracking-wide">
+                Lyvievelle.
+            </h1>
+
+            <p class="font-heading italic text-xl text-[#6b4c59] mt-9 tracking-wide">
+                An eye for beauty, a mind for meaning, a heart for words.𓍯𓂃
+            </p>
+
+            <!-- gift box -->
+            <div class="gift-stage h-72 w-full max-w-md relative grid place-items-center mx-auto">
+
+                <div class="sparkle absolute left-8 top-24 text-2xl text-[#d58ca5]">✧</div>
+                <div class="sparkle s2 absolute right-8 top-16 text-2xl text-[#d58ca5]">♡</div>
+                <div class="sparkle s3 absolute right-14 bottom-12 text-2xl text-[#d58ca5]">✦</div>
+
+                <div class="gift-box">
+
+                    <div class="box-bottom">
+                        <div class="box-plaid"></div>
+                        <div class="box-ribbon"></div>
+                        <div class="box-side"></div>
+                    </div>
+
+                    <div class="box-lid">
+                        <div class="box-plaid"></div>
+                        <div class="box-ribbon"></div>
+                    </div>
+
+                    <div class="box-bow">
+                        <span class="bow-loop bow-left"></span>
+                        <span class="bow-loop bow-right"></span>
+                        <span class="bow-knot"></span>
+                        <span class="bow-tail tail-left"></span>
+                        <span class="bow-tail tail-right"></span>
+                    </div>
+
+                </div>
+            </div>
+
+            <p class="gift-hide font-script text-4xl text-[#9c5b74] mb-4 tracking-wide animate-pulse">
+                Untie the ribbon to open my little world.
+            </p>
+
+            <div class="gift-hide">
+                <label for="stage-mirror" class="inline-flex items-center gap-3 px-7 py-3.5 rounded-full bg-[#A85F7C] hover:bg-[#8E4B66] text-white text-sm shadow-lg hover:-translate-y-1 transition cursor-pointer">
+                    Well, shall we? ♡
+                </label>
+            </div>
+
+            <p class="text-xs tracking-widest text-[#9c7584] mt-8">
+                CURATED WITH LOVE.ᥫ᭡
+            </p>
+
+        </div>
+    </section>
+
+    <!-- mirror page -->
+    <section class="mirror-screen plaid-bg min-h-screen px-5 py-10 flex flex-col items-center justify-center" id="portraitReveal">
+
+        <div class="w-full max-w-3xl mx-auto">
+
+            <div class="bg-[#fffaf9]/95 border border-[#efd7df] rounded-2xl shadow-xl p-8 md:p-12 text-center">
+
+                <p class="text-xs tracking-widest uppercase text-[#A85F7C]">
+                    THE GIRL BEHIND THE LITTLE WORLD
+                </p>
+
+                <!-- vanity mirror -->
+                <div class="w-60 mx-auto mt-6 mb-4 relative">
+
+                    <div class="mirror-frame h-64 w-48 mx-auto border-8 border-[#e8a6ba] p-2 shadow-md relative hover:-translate-y-1 transition group">
+
+                        <div class="mirror-glass h-full overflow-hidden bg-[#fff0f4]">
+
+                            <img src="images/mirrorport.jpg" alt="Mymirror portrait" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+
+                        </div>
+
+                        <img src="images/deco-bow.png" alt="" class="w-20 h-20 object-contain absolute -top-7 -right-7 rotate-12 pointer-events-none" />
+
+                    </div>
+
+                    <div class="h-7 w-24 mx-auto bg-gradient-to-r from-[#d88ca4] via-[#f6c1d0] to-[#d88ca4] rounded-b-lg"></div>
+
+                    <div class="h-3 w-56 mx-auto bg-gradient-to-b from-[#f7d6df] to-[#d995ab] rounded-full relative">
+
+                        <span class="w-1.5 h-1.5 bg-white rounded-full absolute top-1 left-9"></span>
+
+                        <span class="w-1.5 h-1.5 bg-white rounded-full absolute top-1 right-10"></span>
+
+                    </div>
+
+                </div>
+
+                <div class="max-w-lg mx-auto">
+
+                    <p class="font-script text-4xl text-[#A85F7C] mb-4">
+                        Oh, hello there! 
+                    </p>
+
+                    <h2 class="font-heading text-4xl text-[#6a4b58] my-2">
+                        I'm <em class="text-[#A85F7C]">Lyren.</em>
+                    </h2>
+
+                    <p class="text-sm text-[#826b75] leading-relaxed mt-1 mb-3">
+                        An Information Technology student with a heart for creativity, an eye for pretty details, and a growing collection of ideas waiting to bloom.
+
+                    </p>
+
+                    <p class="font-script font-medium text-[#A85F7C] mb-4 tracking-wide text-2xl">
+                        A little bit of technology, a lot of personality.𓍯𓂃
+                    </p>
+
+                    <label for="stage-portfolio" class="inline-flex items-center gap-3 px-7 py-3.5 rounded-full bg-[#A85F7C] hover:bg-[#8E4B66] text-white text-sm shadow-lg hover:-translate-y-1 transition cursor-pointer">
+                        Come inside ✿
+                    </label>
+
+                </div>
+            </div>
+
+            <label for="stage-gift" class="block mt-5 text-center text-xs text-[#A85F7C] underline underline-offset-4 cursor-pointer">
+                Watch the gift opening again
+            </label>
+
+        </div>
+    </section>
+
+    <!-- portfolio page -->
+    <div id="portfolio" class="portfolio-page bg-[#FFFAF8]">
+
+        <input type="checkbox" id="nav-toggle" hidden />
+
+        <!-- header and nav -->
+        <header class="h-20 flex items-center justify-between px-8 md:px-16 border-b border-[#f0dfe5] bg-[#fffaf8]/95 sticky top-0 z-50 backdrop-blur-md">
+
+            <a class="text-2xl font-semibold tracking-widest text-[#A85F7C] no-underline" href="#home">
+                LYVIEVELLE <span class="text-base">𐙚 ̊</span>
+            </a>
+
+            <label for="nav-toggle" class="md:hidden flex flex-col gap-1.5 p-2 cursor-pointer">
+                <span class="w-6 h-0.5 bg-[#9d657b] block"></span>
+                <span class="w-6 h-0.5 bg-[#9d657b] block"></span>
+                <span class="w-6 h-0.5 bg-[#9d657b] block"></span>
+            </label>
+
+            <nav class="nav-links hidden md:flex items-center gap-7 text-xs text-[#795d69] absolute md:static left-0 right-0 top-20 bg-[#fffaf8] md:bg-transparent p-6 md:p-0 border-b md:border-0 border-[#EED8E0] flex-col md:flex-row">
+                <a href="#video" class="hover:text-[#A85F7C] transition">Video Introduction</a>
+                <a href="#about" class="hover:text-[#A85F7C] transition">About Me</a>
+                <a href="#skills" class="hover:text-[#A85F7C] transition">Skills</a>
+                <a href="#projects" class="hover:text-[#A85F7C] transition">Projects</a>
+                <a href="#contact" class="hover:text-[#A85F7C] transition">Contact</a>
+                <a href="#exhibit" class="hover:text-[#A85F7C] transition">Exhibit</a>
+            </nav>
+
+            <a class="hidden md:inline font-heading font-medium text-lg text-[#A85F7C]" href="#contact">
+                contact me ♡
+            </a>
+
+        </header>
+
+        <main>
+
+            <!-- hero page -->
+            <section class="lilies-bg min-h-screen px-8 md:px-16 py-24 grid md:grid-cols-2 items-center gap-12 relative overflow-hidden" id="home">
+
+                <div class="relative z-10 max-w-2xl">
+
+                    <p class="text-xs tracking-widest uppercase text-[#A85F7C] mb-10">
+                        — A PERSONAL PORTFOLIO · EST. 2026
+                    </p>
+
+                     <h1 class="font-heading font-medium text-5xl md:text-7xl leading-snug text-[#634a55] my-5">Welcome to<br/>
+
+                     <em class="text-[#A85F7C] font-normal">my little world.</em>
+                    
+                    </h1>
+
+                    <p class="text-base text-lg leading-loose text-[#6d5862] max-w-xl">
+                        I'm <strong class="text-[#59424D]">Lyren Joy G. Mentino</strong> — an Information Technology student learning to turn little idea into something real. Somewhere between writing, creating, and figuring out code, I'm discovering more of what I can do.
+                    </p>
+
+                    <div class="flex items-center gap-6 flex-wrap mt-8">
+
+                        <a class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#A85F7C] hover:bg-[#8E4B66] text-white text-sm shadow-lg hover:-translate-y-1 transition" href="#projects">
+                            Explore my projects
+                        </a>
+
+                        <a class="text-base underline decoration-[#FFB7CC] underline-offset-4 hover:text-[#A85F7C]" href="#about">
+                            A little about me <span class="text-[#A85F7C]">♡</span>
+                        </a>
+
+                    </div>
+
+                    <p class="font-heading text-2xl text-[#A85F7C] mt-8 mb-6">
+                        life is beautiful.𑣲𝄞
+                    </p>
+
+                </div>
+
+                <!-- hero image and decor -->
+                <div class="relative z-10 min-h-[520px] grid place-items-center">
+
+                    <img src="images/deco-lilies.png" alt="" class="float-slow absolute -left-2 bottom-4 w-44 opacity-90 pointer-events-none" />
+
+                    <img src="images/my-melody.png" alt="My Melody wearing a pink bow" class="float-slow absolute right-2 top-0 w-36 hover:scale-110 transition z-10" />
+
+                    <!-- envelope portrait -->
+                    <div class="hero-letter float-slow relative w-96 md:w-[500px] h-72 md:h-80 mt-32 cursor-pointer z-10">
+
+                        <div class="absolute inset-0 bg-[#ffe3ec] border border-[#e6adc0] rounded-xl shadow-2xl"></div>
+
+                        <div class="letter-photo-card absolute left-5 right-5 top-5 bg-[#fffdfc] border border-[#f2dce4] rounded-lg p-3 pb-12 shadow-lg">
+
+                            <div class="overflow-hidden rounded bg-[#FFF1F5]">
+                                <img src="images/ly-portrait.jpg" alt="My portrait" class="w-full h-80 md:h-96 object-cover object-top" />
+                            </div>
+
+                            <div class="absolute bottom-2.5 left-0 right-0 text-center font-script text-3xl text-[#A85F7C]">
+                                the girl behind it all.𐙚 ̊.
+                            </div>
+
+                        </div>
+
+                        <div class="letter-pocket absolute inset-0 rounded-xl border border-[#e6adc0] pointer-events-none">
+
+                            <span class="letter-hint absolute bottom-6 left-0 right-0 text-center font-heading text-4xl text-[#A85F7C] transition">
+                            ♡
+                            </span>
+
+                        </div>
+
+                        <div class="letter-flap absolute top-0 left-0 right-0 h-44 bg-gradient-to-b from-[#ffd7e3] to-[#ffc4d6] border border-[#e6adc0] grid place-items-center">
+
+                            <img src="images/deco-bow.png" alt="" class="letter-bow w-24 h-24 object-contain mt-6 transition" />
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- video intro-->
+            <section class="heart-bg px-8 md:px-16 py-24 text-center" id="video">
+
+                <div class="max-w-2xl mx-auto mb-10">
+
+                    <p class="text-xs tracking-widest uppercase text-[#A85F7C] mb-10">
+                        WORDS ARE NICE. BUT LET ME SHOW YOU WHO I ACTUALLY AM.ꪆৎ
+                    </p>
+
+                    <h2 class="font-heading text-5xl md:text-6xl text-[#654b57] my-3 mb-6">
+                        A Glimpse of <em class="text-[#A85F7C] font-normal">Me.</em>
+                    </h2>
+
+                </div>
+
+                <div class="max-w-2xl mx-auto bg-white p-4 pb-6 border border-[#efdce3] rounded-lg shadow-xl hover:-translate-y-2 transition">
+
+                    <video controls playsinline preload="metadata" poster="images/video-poster.svg" class="w-full aspect-video bg-[#f7e7ed] object-cover rounded">
+
+                        <source src="videos/intro.mp4" type="video/mp4" />
+                        Your browser does not support embedded video. Add your recorded MP4 as videos/intro.mp4.
+                    </video>
+
+                    <div class="pt-5 text-center text-[#896b78]">
+                        <span class="text-xl text-[#A85F7C] block">♡</span>
+                        <span class="text-xs tracking-widest">𐙚 ̊ GET TO KNOW ME BETTER 𐙚 ̊</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- about me/diary -->
+            <section class="bg-[#fffdfb] px-8 md:px-16 py-24" id="about">
+
+                <div class="max-w-2xl mb-8">
+                    <p class="text-xs tracking-widest uppercase text-[#A85F7C] mb-6">BENEATH THE SURFACE</p>
+
+                    <h2 class="font-heading text-5xl md:text-5xl text-[#654b57] my-3">Dear <em class="text-[#A85F7C] font-normal">Diary,</em></h2>
+
+                    <p class="text-sm text-[#8c7580]">I've always had a thing for stories. Turns out, I have a thing for figuring things out, too.</p>
+
+                </div>
+
+                <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+                    <div class="plaid-bg min-h-[540px] relative grid place-items-center p-8 pb-20 border border-[#f1dfe5] rounded-xl shadow-lg group">
+
+                        <img src="images/diary-keepsake.png" alt="Pink diary tied with a satin ribbon and lilies" class="w-96 max-w-full group-hover:-translate-y-2 transition duration-500" />
+
+                        <p class="font-script text-2xl text-[#A85F7C] absolute bottom-4 right-5 text-right">
+                            All to Him, all for Him.𓍯𓂃
+                        </p>
+
+                    </div>
+
+                    <div class="text-sm leading-loose text-justify text-[#75606a] space-y-4">
+
+                        <p class="dropcap">
+                            I grew up in Tapaz, Capiz, where a good part of who I am began taking shape. I've always been drawn to words, stories, and the little details people sometimes overlook. For a while, writing was my way of making sense of the world. I was a student journalist and eventually became Editor-in-Chief of our school publication. I suppose I liked giving thoughts somewhere to belong.
+
+                            If you had asked me before what I wanted to become, Information Technology probably wouldn't have been my first answer. Psychology was once on my mind. But as I thought more about my future, I also had to think about practicality, opportunities, and the kind of security I wanted to build for myself and my family. That led me here, to BS Information Technology at Filamer Christian University.
+                        </p>
+
+                        <p>
+                          And no, I didn't exactly arrive knowing how to code. In fact, I started with very little technical background. There was a lot to learn, a lot to Google, and a fair share of moments when one error somehow turned into five. But I'm learning to appreciate the process. Not every path has to begin with certainty. Sometimes, you just have to be willing to begin.
+
+                        Outside academics, I'm still very much the girl who can spend time choosing the right shade of lipstick, admiring pretty stationery, collecting ribbons, or getting lost in a good piece of writing. I like things with thought behind them. A well-arranged layout, a sentence that stays with you, a little detail that makes something feel personal.
+                        </p>
+
+                        <p>
+                           Perhaps that's what connects all these seemingly different interests. I like creating things that mean something.
+                            
+                           And through all the figuring out, I hold on to the One who gives my journey its direction.
+                            Matthew 7:7
+                           “Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you.”
+
+                        </p>
+
+
+                        <div>
+                            <span class="block text-xs tracking-widest text-[#A85F7C] mb-2">A few things that make me, me.</span>
+                            <div class="flex flex-wrap gap-2 text-xs text-[#956b7c]">
+                                <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1.5">pink</span>
+                                <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1.5">makeup</span>
+                                <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1.5">perfume</span>
+                                <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1.5">matcha</span>
+                                <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1.5">blush</span>
+                                <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1.5">fan</span>
+                                 <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1.5">bow</span>
+                            </div>
+                        </div>
+
+                        <p class="font-script text-3xl text-[#A85F7C] pt-2">with love, Lyren ♡</p>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- vanity/skills-->
+            <section class="plaid-bg px-8 md:px-16 py-24" id="skills">
+
+                <div class="max-w-2xl mx-auto text-center mb-12">
+
+                    <p class="text-xs tracking-widest uppercase text-[#A85F7C] mb-8">A FEW THINGS ON MY VANITY</p>
+                    <h2 class="font-heading text-5xl md:text-6xl text-[#654b57] my-3">The <em class="text-[#A85F7C] font-normal">Vanity</em></h2>
+                    <p class="text-sm text-[#8c7580] mt-6">Tools and skills I'm learning to use, one little step at a time. Hover each tray to flip it.</p>
+
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+
+                    <!-- card 1 -->
+                    <article class="vanity-card min-h-80 cursor-pointer">
+                        <div class="vanity-flipper relative w-full h-full min-h-80">
+
+                            <div class="vanity-front absolute inset-0 rounded-xl p-7 flex flex-col items-center justify-center text-center bg-white border border-[#f0dce3] shadow-lg">
+
+                                <div class="w-24 h-24 rounded-full overflow-hidden shrink-0 border border-[#f0d2dd] mb-4">
+                                    <img src="images/vanity1.jpg" alt="Vanity Skill 1" class="w-full h-full object-cover object-center block" />
+                                </div>
+
+                                <p class="text-xs tracking-widest text-[#b17d90]">01 · DESIGN &amp; MAKEUP</p>
+                                <h3 class="font-heading text-2xl text-[#694d59] my-2 mb-8">Beauty &amp; Details</h3>
+                                <span class="font-script text-2xl text-[#A85F7C]">flip ♡</span>
+
+                            </div>
+
+                            <div class="vanity-back absolute inset-0 rounded-xl p-7 flex flex-col items-center justify-center text-center bg-white border border-[#FFB7CC] shadow-xl">
+
+                                <p class="text-xs tracking-widest text-[#b17d90]">01 · DESIGN &amp; MAKEUP</p>
+                                <h3 class="font-heading text-2xl text-[#694d59] my-2">Beauty &amp; Details</h3>
+
+                                <p class="text-xs leading-relaxed text-[#7c6771] mb-4">
+                                    Makeup and design asks for the same eye:balance, color harmony, and a sense of what feels right. I like to think of it as a way to make the world a little prettier, one detail at a time.
+                                </p>
+
+                                <div class="flex flex-wrap justify-center gap-2 text-xs text-[#956b7c]">
+                                    <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1">Makeup artistry</span>
+                                    <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1">Figma</span>
+                                    <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1">Visual design</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </article>
+
+                    <!-- card 2 -->
+                    <article class="vanity-card min-h-80 cursor-pointer">
+                        <div class="vanity-flipper relative w-full h-full min-h-80">
+
+                            <div class="vanity-front absolute inset-0 rounded-xl p-7 flex flex-col items-center justify-center text-center bg-white border border-[#f0dce3] shadow-lg">
+
+                                <div class="w-24 h-24 rounded-full overflow-hidden shrink-0 border border-[#f0d2dd] mb-4">
+                                    <img src="images/vanity2.JPG" alt="Vanity Skill 2" class="w-full h-full object-cover object-center block" />
+                                </div>
+
+                                <p class="text-xs tracking-widest text-[#b17d90]">02 · JOURNALISM &amp; WRITING</p>
+                                <h3 class="font-heading text-2xl text-[#694d59] my-2">Words &amp; Stories</h3>
+                                <span class="font-script text-2xl text-[#A85F7C]">flip ♡</span>
+
+                            </div>
+
+                            <div class="vanity-back absolute inset-0 rounded-xl p-7 flex flex-col items-center justify-center text-center bg-white border border-[#FFB7CC] shadow-xl">
+
+                                <p class="text-xs tracking-widest text-[#b17d90]">02 · JOURNALISM &amp; WRITING</p>
+                                <h3 class="font-heading text-2xl text-[#694d59] my-2">Words &amp; Stories</h3>
+                                <p class="text-xs leading-relaxed text-[#7c6771] mb-4">
+
+                                    Years of writing in The Palm taught me how to structure an argument, how to research, and how to write with clarity and purpose. I also learned how to lead a team, edit stories, and help others find their voice.
+                                </p>
+
+                                <div class="flex flex-wrap justify-center gap-2 text-xs text-[#956b7c]">
+                                    <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1">Journalism</span>
+                                    <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1">Feature writing</span>
+                                    <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1">Article Making</span>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </article>
+
+                    <!-- card 3 -->
+                    <article class="vanity-card min-h-80 cursor-pointer">
+                        <div class="vanity-flipper relative w-full h-full min-h-80">
+
+                            <div class="vanity-front absolute inset-0 rounded-xl p-7 flex flex-col items-center justify-center text-center bg-white border border-[#f0dce3] shadow-lg">
+
+                                <div class="w-24 h-24 rounded-full overflow-hidden shrink-0border border-[#f0d2dd] mb-4">
+                                    <img src="images/vanity3.png" alt="Vanity Skill 3" class="w-full h-full object-cover object-center block" />
+                                </div>
+
+                                <p class="text-xs tracking-widest text-[#b17d90]">03 · TECH &amp; DATABASES</p>
+                                <h3 class="font-heading text-2xl text-[#694d59] my-2">Behind the Scenes</h3>
+                                <span class="font-script text-2xl text-[#A85F7C]">flip ♡</span>
+
+                            </div>
+
+                            <div class="vanity-back absolute inset-0 rounded-xl p-7 flex flex-col items-center justify-center text-center bg-white border border-[#FFB7CC] shadow-xl">
+
+                                <p class="text-xs tracking-widest text-[#b17d90]">03 · TECH &amp; DATABASES</p>
+                                <h3 class="font-heading text-2xl text-[#694d59] my-2">Behind the Scenes</h3>
+
+                                <p class="text-xs leading-relaxed text-[#7c6771] mb-4">
+                                    My newest self. I am still learning how systems behave, breaking layouts on purpose, and figuring out how to make things work. I like to think of it as a way to understand the world behind the pretty details.
+                                </p>
+
+                                <div class="flex flex-wrap justify-center gap-2 text-xs text-[#956b7c]">
+                                    <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1">Microsoft Access</span>
+                                    <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1">HTML &amp; Tailwind</span>
+                                    <span class="bg-[#fff0f4] border border-[#f1dbe3] rounded-full px-3 py-1">Tables &amp; queries</span>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="text-center text-xs text-[#8c6c79] mt-8">
+                    A few things I can do, and a few things I'm learning to do.𐙚 ̊
+                </p>
+
+            </section>
+
+            <!-- projects/keepsake-->
+            <section class="bg-[#FFFAF8] px-8 md:px-16 py-20" id="projects">
+
+        <div class="max-w-2xl mx-auto text-center mb-28">
+
+            <p class="text-xs tracking-widest uppercase text-[#A85F7C] mb-8">KEPT ON PURPOSE.𐙚</p>
+
+            <h2 class="font-heading text-5xl md:text-6xl text-[#654b57] leading-normal pt-2 my-3">
+                My little keepsakes.</em>
+            </h2>
+
+            <p class="text-sm text-[#8c7580]">Three folders of work I built while figuring things out. Hover each folder to pull out the page.</p>
+
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-10 max-w-6xl mx-auto pt-12">
+
+            <!-- folder 1-->
+            <article class="keepsake-folder relative pt-7 cursor-pointer group">
+
+                <div class="absolute top-0 left-0 bg-[#f7d6e2] border border-b-0 border-[#ebb8c8] px-4 py-1.5 text-[10px] tracking-widest text-[#8E4B66] z-0">
+                    01 · LUMIERE'S DELIGHTS
+                </div>
+
+                <div class="relative bg-[#fae4ec] border border-[#ebb8c8] pt-6 shadow-md">
+
+                    <div class="folder-page relative z-10 mx-4 -mt-12 bg-white border border-[#f0dce3] p-2 shadow-sm overflow-hidden">
+                        <img src="images/lumieres-delights.png" alt="Lumiere's Delights" class="w-full h-44 object-cover block" />
+                    </div>
+
+                    <div class="relative z-20 -mt-20 bg-white border-t border-[#f0dce3] p-6 pt-7 text-center shadow-lg min-h-[270px] flex flex-col justify-between">
+
+                        <div>
+                            <p class="text-[10px] tracking-widest text-[#b17d90]">FIGMA PROTOTYPE · WEB DESIGN</p>
+                            <h3 class="font-script text-4xl text-[#A85F7C] my-2">Lumiere's Delights</h3>
+
+                            <p class="text-xs leading-relaxed text-[#7c6771] mb-4">
+                                I designed and built this sweet patisserie landing concept ("Blush, bite, delight.") from scratch to see if a beginner layout could feel like stepping into a bakery window.
+                            </p>
+        
+                        </div>
+
+                        <div>
+
+                            <a class="mt-4 inline-flex items-center justify-center gap-2 px-5 py-2 bg-[#fff0f4] hover:bg-[#A85F7C] text-[#A85F7C] hover:text-white border border-[#f1dbe3] text-xs transition" href="#modal-lumieres">
+                                Open keepsake <span>✿</span>
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- folder 2 -->
+            <article class="keepsake-folder relative pt-7 cursor-pointer group">
+
+                <div class="absolute top-0 left-0 bg-[#f7d6e2] border border-b-0 border-[#ebb8c8] px-4 py-1.5 text-[10px] tracking-widest text-[#8E4B66] z-0">
+                    02 · LA VIE EST BELLE
+                </div>
+
+                <div class="relative bg-[#fae4ec] border border-[#ebb8c8] pt-6 shadow-md">
+
+                    <div class="folder-page relative z-10 mx-4 -mt-12 bg-white border border-[#f0dce3] p-2 shadow-sm overflow-hidden">
+                        <img src="images/pink-album.png" alt="La Vie Est Belle" class="w-full h-44 object-cover block" />
+                    </div>
+
+                    <div class="relative z-20 -mt-20 bg-white border-t border-[#f0dce3] p-6 pt-7 text-center shadow-lg min-h-[270px] flex flex-col justify-between">
+
+                        <div>
+                            <p class="text-[10px] tracking-widest text-[#b17d90]">CSS GRID · PHOTO GALLERY</p>
+                            <h3 class="font-script text-4xl text-[#A85F7C] my-2">La Vie Est Belle</h3>
+
+                            <p class="text-xs leading-relaxed text-[#7c6771] mb-4">
+                                As the sole creator and layout designer for my midterm gallery, I paired a glowing pink moon with favorite memories of my girls to archive moments worth keeping.
+                            </p>
+
+                        </div>
+
+                        <div>
+                    
+                            <a class="mt-4 inline-flex items-center justify-center gap-2 px-5 py-2 bg-[#fff0f4] hover:bg-[#A85F7C] text-[#A85F7C] hover:text-white border border-[#f1dbe3] text-xs transition" href="#modal-lavie">
+                                Open keepsake <span>✿</span>
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- folder 3 -->
+            <article class="keepsake-folder relative pt-7 cursor-pointer group">
+
+                <div class="absolute top-0 left-0 bg-[#f7d6e2] border border-b-0 border-[#ebb8c8] px-4 py-1.5 text-[10px] tracking-widest text-[#8E4B66] z-0">
+                    03 · BLUSH &amp; BLOOM
+                </div>
+
+                <div class="relative bg-[#fae4ec] border border-[#ebb8c8] pt-6 shadow-md">
+
+                    <div class="folder-page relative z-10 mx-4 -mt-12 bg-white border border-[#f0dce3] p-2 shadow-sm overflow-hidden">
+                        <img src="images/database.png" alt="Blush and Bloom Database" class="w-full h-44 object-cover block" />
+                    </div>
+
+                    <div class="relative z-20 -mt-20 bg-white border-t border-[#f0dce3] p-6 pt-7 text-center shadow-lg min-h-[270px] flex flex-col justify-between">
+
+                        <div>
+                            <p class="text-[10px] tracking-widest text-[#b17d90]">MICROSOFT ACCESS · DATABASE</p>
+                            <h3 class="font-script text-4xl text-[#A85F7C] my-2">Blush &amp; Bloom</h3>
+
+                            <p class="text-xs leading-relaxed text-[#7c6771] mb-4">
+                                Acting as database designer, I structured tables, order entries, and summary reports for an online boutique. Where my love for pink aesthetics learned how to behave like real data.
+                            </p>
+
+                        </div>
+                        
+                        <div>
+                            
+                            <a class="mt-4 inline-flex items-center justify-center gap-2 px-5 py-2 bg-[#fff0f4] hover:bg-[#A85F7C] text-[#A85F7C] hover:text-white border border-[#f1dbe3] text-xs transition" href="#modal-blush">
+                                Open keepsake <span>✿</span>
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+            <!-- contact page-->
+            <section class="heart-bg px-8 md:px-16 py-24 grid place-items-center" id="contact">
+
+                <div class="contact-envelope w-full max-w-2xl text-center p-10 md:p-16 border border-[#ebd3dd] relative shadow-xl overflow-hidden">
+
+                    <div class="absolute inset-3 bg-[#fffdfb]/95"></div>
+
+                    <img src="images/deco-bow.png" alt="Bow Decoration" class="w-16 md:w-20 absolute right-5 top-4 rotate-12 pointer-events-none z-10" />
+
+                    <img src="images/my-melody.png" alt="My Melody" class="w-20 md:w-24 absolute left-5 bottom-4 opacity-85 pointer-events-none z-10" />
+
+                    <div class="relative z-10">
+
+                        <p class="text-xs tracking-widest uppercase text-[#A85F7C] mb-8">THE DOOR IS ALWAYS OPEN</p>
+
+                        <h2 class="font-heading text-5xl md:text-6xl text-[#654b57] my-3">
+                            Little <em class="text-[#A85F7C] font-normal">letters?</em>
+                        </h2>
+
+                        <p class="text-sm text-[#866f79] max-w-md mx-auto">
+                            Have a question, a kind note, or an idea to share? I'd be happy to hear from you. ᥫ᭡ 
+                        </p>
+
+                        <div class="flex flex-col md:flex-row justify-center gap-6 md:gap-12 text-center md:text-left border-y border-[#eedde3] py-6 my-7 max-w-lg mx-auto">
+
+                            <div>
+                                <span class="block text-xs tracking-widest text-[#A85F7C] mb-1">EMAIL</span>
+
+                                <a class="text-sm text-[#A85F7C] underline decoration-[#FFB7CC] underline-offset-4 hover:text-[#8E4B66]" href="mailto:lmentino@filamer.edu.ph">
+                                    lmentino@filamer.edu.ph
+                                </a>
+
+                            </div>
+
+                            <div>
+                                <span class="block text-xs tracking-widest text-[#A85F7C] mb-1">SOCIALS</span>
+
+                                <a class="text-sm text-[#A85F7C] underline decoration-[#FFB7CC] underline-offset-4 hover:text-[#8E4B66]" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                                   @lyvievelle
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                        <p class="font-heading italic text-lg text-[#755763] wide-tracking">
+                            Thank you for taking a little time to explore my world.
+                        </p>
+
+                        <p class="font-script text-2xl text-right text-[#A85F7C] mt-2">
+                            warmly, Lyren ♡
+                        </p>
+
+                    </div>
+                </div>
+            </section>
+
+              <section class="bg-[#fffdfb] px-8 md:px-16 py-24" id="exhibit">
+
+           <!-- basket,flowers -->
+        <div class="max-w-5xl mx-auto relative pt-10">
+
+            <!-- basket handle -->
+            <div class="hidden md:block absolute left-1/2 -translate-x-1/2 top-0 w-[640px] h-[340px] border-[14px] border-[#e7c3af] rounded-t-full pointer-events-none z-0 opacity-85"></div>
+
+            <!-- flowers -->
+            <div class="relative z-10 grid md:grid-cols-3 gap-8 items-end px-4 md:px-10">
+
+                <!-- flower 1 -->
+                <figure class="flower-bloom relative flex flex-col items-center md:translate-y-6">
+                    <div class="relative w-56 h-56 flex items-center justify-center">
+                        <div class="absolute inset-0 rounded-full bg-[#ffdce8] border border-[#f2bdd0] shadow-md"></div>
+                        <div class="absolute -top-2 left-8 w-20 h-20 rounded-full bg-[#ffe8f0] border border-[#f5c8d8]"></div>
+                        <div class="absolute -top-2 right-8 w-20 h-20 rounded-full bg-[#ffe8f0] border border-[#f5c8d8]"></div>
+                        <div class="absolute top-10 -left-3 w-20 h-20 rounded-full bg-[#ffe8f0] border border-[#f5c8d8]"></div>
+                        <div class="absolute top-10 -right-3 w-20 h-20 rounded-full bg-[#ffe8f0] border border-[#f5c8d8]"></div>
+                        <div class="absolute -bottom-2 left-10 w-20 h-20 rounded-full bg-[#ffe8f0] border border-[#f5c8d8]"></div>
+                        <div class="absolute -bottom-2 right-10 w-20 h-20 rounded-full bg-[#ffe8f0] border border-[#f5c8d8]"></div>
+
+                        <div class="relative z-10 w-44 h-44 rounded-full overflow-hidden border-4 border-white shadow-inner bg-[#fff0f4]">
+                            <img src="images/p1.jpg" alt="Exhibit Photo 1" class="w-full h-full object-cover object-center block" />
+                        </div>
+                    </div>
+
+                    <figcaption class="relative z-20 -mt-3 bg-[#fffdfb] border border-[#f0d8e1] px-4 py-2.5 text-center shadow-sm max-w-[230px]">
+                        <b class="font-script text-2xl text-[#A85F7C] block leading-tight">Stress Marias</b>
+                        
+                    </figcaption>
+
+                    <div class="relative flex flex-col items-center">
+                        <div class="w-1.5 h-16 bg-[#9fb89a]"></div>
+                        <div class="w-8 h-4 bg-[#b4cbb0] rounded-tl-full rounded-br-full absolute top-3 -left-7 -rotate-12"></div>
+                        <div class="w-8 h-4 bg-[#a7c0a2] rounded-tr-full rounded-bl-full absolute top-6 -right-7 rotate-12"></div>
+                    </div>
+                </figure>
+
+                <!-- flower 2 -->
+                <figure class="flower-bloom relative flex flex-col items-center md:-translate-y-4">
+                    <div class="relative w-60 h-60 flex items-center justify-center">
+                        <div class="absolute inset-0 rounded-full bg-[#ffd2e2] border border-[#ebaec4] shadow-md"></div>
+                        <div class="absolute -top-3 left-9 w-24 h-24 rounded-full bg-[#ffe5ee] border border-[#f3c1d3]"></div>
+                        <div class="absolute -top-3 right-9 w-24 h-24 rounded-full bg-[#ffe5ee] border border-[#f3c1d3]"></div>
+                        <div class="absolute top-12 -left-3 w-22 h-22 rounded-full bg-[#ffe5ee] border border-[#f3c1d3]"></div>
+                        <div class="absolute top-12 -right-3 w-22 h-22 rounded-full bg-[#ffe5ee] border border-[#f3c1d3]"></div>
+                        <div class="absolute -bottom-2 left-11 w-22 h-22 rounded-full bg-[#ffe5ee] border border-[#f3c1d3]"></div>
+                        <div class="absolute -bottom-2 right-11 w-22 h-22 rounded-full bg-[#ffe5ee] border border-[#f3c1d3]"></div>
+
+                        <div class="relative z-10 w-48 h-48 rounded-full overflow-hidden border-4 border-white shadow-inner bg-[#fff0f4]">
+                            <img src="images/p2.JPEG" alt="Exhibit Photo 2" class="w-full h-full object-cover object-center block" />
+                        </div>
+                    </div>
+
+                    <figcaption class="relative z-20 -mt-3 bg-[#fffdfb] border border-[#f0d8e1] px-4 py-2.5 text-center shadow-sm max-w-[240px]">
+                        <b class="font-script text-2xl text-[#A85F7C] block leading-tight">TechTriaPlus</b>
+                       
+                    </figcaption>
+
+                    <div class="relative flex flex-col items-center">
+                        <div class="w-1.5 h-24 bg-[#9fb89a]"></div>
+                        <div class="w-9 h-4 bg-[#b4cbb0] rounded-tl-full rounded-br-full absolute top-5 -left-8 -rotate-12"></div>
+                        <div class="w-9 h-4 bg-[#a7c0a2] rounded-tr-full rounded-bl-full absolute top-10 -right-8 rotate-12"></div>
+                    </div>
+                </figure>
+
+                <!-- flower 3 -->
+                <figure class="flower-bloom relative flex flex-col items-center md:translate-y-6">
+                    <div class="relative w-56 h-56 flex items-center justify-center">
+                        <div class="absolute inset-0 rounded-full bg-[#ffdce8] border border-[#f2bdd0] shadow-md"></div>
+                        <div class="absolute -top-2 left-8 w-20 h-20 rounded-full bg-[#ffe8f0] border border-[#f5c8d8]"></div>
+                        <div class="absolute -top-2 right-8 w-20 h-20 rounded-full bg-[#ffe8f0] border border-[#f5c8d8]"></div>
+                        <div class="absolute top-10 -left-3 w-20 h-20 rounded-full bg-[#ffe8f0] border border-[#f5c8d8]"></div>
+                        <div class="absolute top-10 -right-3 w-20 h-20 rounded-full bg-[#ffe8f0] border border-[#f5c8d8]"></div>
+                        <div class="absolute -bottom-2 left-10 w-20 h-20 rounded-full bg-[#ffe8f0] border border-[#f5c8d8]"></div>
+                        <div class="absolute -bottom-2 right-10 w-20 h-20 rounded-full bg-[#ffe8f0] border border-[#f5c8d8]"></div>
+
+                        <div class="relative z-10 w-44 h-44 rounded-full overflow-hidden border-4 border-white shadow-inner bg-[#fff0f4]">
+                            <img src="images/p3.PNG" alt="Exhibit Photo 3" class="w-full h-full object-cover object-top block" />
+                        </div>
+                    </div>
+
+                    <figcaption class="relative z-20 -mt-3 bg-[#fffdfb] border border-[#f0d8e1] px-4 py-2.5 text-center shadow-sm max-w-[230px]">
+                        <b class="font-script text-2xl text-[#A85F7C] block leading-tight">Logbeat</b>
+            
+                    </figcaption>
+
+                    <div class="relative flex flex-col items-center">
+                        <div class="w-1.5 h-16 bg-[#9fb89a]"></div>
+                        <div class="w-8 h-4 bg-[#b4cbb0] rounded-tl-full rounded-br-full absolute top-3 -left-7 -rotate-12"></div>
+                        <div class="w-8 h-4 bg-[#a7c0a2] rounded-tr-full rounded-bl-full absolute top-6 -right-7 rotate-12"></div>
+                    </div>
+                </figure>
+
+            </div>
+
+            <!-- basket -->
+            <div class="relative z-20 -mt-6 max-w-3xl mx-auto">
+                <div class="h-7 bg-[#ecd0be] border-2 border-[#d9b29c] rounded-full shadow-md relative z-10 mx-auto w-[96%]"></div>
+                <div class="basket-weave -mt-3 mx-auto w-[90%] pt-8 pb-7 px-6 border-2 border-t-0 border-[#d9b29c] rounded-b-[4rem] shadow-xl text-center relative">
+                    <div class="inline-block bg-[#fffaf8]/95 border border-[#f0d3dd] px-7 py-3 shadow-sm">
+                        <p class="font-script text-3xl text-[#A85F7C] leading-none">
+                            Exhibit Visit ୨୧
+                        </p>
+                        <p class="text-[11px] tracking-widest uppercase text-[#8c6c79] mt-1.5">
+                            Monday, December 7, 2026
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+<!--reflection -->
+        <div class="max-w-3xl mx-auto mt-14 relative">
+
+            <div class="w-fit mx-auto bg-[#ffe8f0] border border-[#f0c7d6] px-5 py-1 text-[10px] tracking-widest uppercase text-[#A85F7C] -mb-3 relative z-10">
+               A day to remember୨୧
+            </div>
+
+            <div class="bg-[#fffdfb] border border-[#eed9e1] p-8 md:p-12 shadow-lg relative">
+                <div class="border border-dashed border-[#f0d5df] p-6 md:p-8">
+
+                    <div class="text-center mb-6">
+                        <h3 class="font-heading text-3xl md:text-4xl text-[#6a4e5a]">
+                            My exhibit reflection
+                        </h3>
+                  
+                    </div>
+
+                    <div class="text-sm leading-loose text-[#6d5862] space-y-4">
+                        <p>
+                            I went into the exhibit expecting to see 3rd years' projects, but I left with a much bigger appreciation for what we can actually do with technology. My favorite was sTRESs Marias, and honestly, it was hard not to get carried away trying everything. From Whack-a-Mole and copying facial expressions to solving a laboratory case by scanning QR codes and following clues, it made learning feel more like playing detective than attending an exhibit. The photobooths caught my attention, too. I liked how we had to trigger the countdown ourselves before taking a picture, then scan a QR code to download our photos. It was such a simple idea, but the execution made the experience more interactive. Another project I found particularly practical was apaldo.com, which used facial recognition and assigned QR codes for attendance. I could already imagine how much time and effort that could save, especially in settings where attendance is taken regularly. 
+                        </p>
+                        <p>
+                           Seeing these projects also got me thinking about what I’d like to create when I reach third year. One idea I’d love to bring to life is The Vanity Archive, an interactive beauty collection that combines QR scanning, face tracking, and hand tracking. Imagine turning something as ordinary as a makeup collection into an experience you can actually interact with. Beyond the technologies themselves, I was equally impressed by how the groups brought their ideas together. You could see the coordination, creativity, and effort behind each output, and it reminded me that a good project takes more than knowing how to code. It takes people who can contribute different ideas and make them work as one. 
+                        </p>
+                    </div>
+
+                    <p class="font-script text-3xl text-[#A85F7C] text-right mt-6">
+                        Lyren, December 2026 ♡
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- end note -->
+        </div>
+                <p class="text-center text-xs tracking-widest text-[#8c6c79] mt-14">
+                    STILL CURIOUS. STILL CREATING. STILL BECOMING.𐙚 ̊
+                </p>
+
+            </section>
+        </main>
+
+        <!-- footer -->
+        <footer class="px-8 md:px-16 py-9 flex flex-col md:flex-row items-center justify-between gap-4 border-t border-[#f0dfe5] bg-[#FFFAF8] text-center">
+
+            <a class=" text-2xl font-semibold tracking-widest text-[#A85F7C]" href="#home">
+                LYVIEVELLE <span class="text-base">𐙚 ̊</span>
+            </a>
+
+            <p class="font-heading text-base text-[#947b85]">
+                All to Him, All for Him. 𓍯𓂃
+            </p>
+
+        </footer>
+    </div>
+
+    <!-- keepsake button destination -->
+    <div class="popup-box fixed inset-0 z-50 grid place-items-center p-5" id="modal-lumieres">
+
+        <a class="fixed inset-0 bg-[#49313d]/50 backdrop-blur-sm" href="#projects"></a>
+
+        <div class="relative z-10 w-full max-w-lg border border-[#edcfda] rounded-xl p-9 bg-[#fffaf8] shadow-2xl">
+            <a class="absolute right-4 top-2.5 text-3xl text-[#A85F7C]" href="#projects">×</a>
+            <p class="text-xs tracking-widest uppercase text-[#A85F7C]">KEEPSAKE NO. 01 · DESIGN</p>
+            <h2 class="font-heading italic text-3xl text-[#A85F7C] my-2">Lumiere's Delights</h2>
+
+            <p class="text-xs leading-relaxed text-[#806d76] mb-4">
+                A patisserie-inspired project presented as a Figma prototype and business card. The visual direction draws on the charm of a French-inspired pastry brand.
+            </p>
+
+            <div class="flex gap-5 py-3 border-t border-[#EED8E0] text-xs">
+                <strong class="w-20 text-[#A85F7C] uppercase font-normal">My role</strong>
+                <span>Student creator / designer</span>
+            </div>
+
+            <div class="flex gap-5 py-3 border-t border-[#EED8E0] text-xs">
+                <strong class="w-20 text-[#A85F7C] uppercase font-normal">Tools</strong>
+                <span>Figma;HTML;CSS</span>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="popup-box fixed inset-0 z-50 grid place-items-center p-5" id="modal-lavie">
+
+        <a class="fixed inset-0 bg-[#49313d]/50 backdrop-blur-sm" href="#projects"></a>
+
+        <div class="relative z-10 w-full max-w-lg border border-[#edcfda] rounded-xl p-9 bg-[#fffaf8] shadow-2xl">
+            <a class="absolute right-4 top-2.5 text-3xl text-[#A85F7C]" href="#projects">×</a>
+            <p class="text-xs tracking-widest uppercase text-[#A85F7C]">KEEPSAKE NO. 02 · PHOTO ALBUM</p>
+            <h2 class="font-heading italic text-3xl text-[#A85F7C] my-2">La Vie Est Belle</h2>
+            <p class="text-xs leading-relaxed text-[#806d76] mb-4">
+                A pink photo album project focused on collecting and presenting photographs in a cohesive visual style. 
+            </p>
+
+            <div class="flex gap-5 py-3 border-t border-[#EED8E0] text-xs">
+                <strong class="w-20 text-[#A85F7C] uppercase font-normal">My role</strong>
+                <span>Student creator</span>
+            </div>
+
+            <div class="flex gap-5 py-3 border-t border-[#EED8E0] text-xs">
+                <strong class="w-20 text-[#A85F7C] uppercase font-normal">Tools</strong>
+                <span>HTML; CSS</span>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="popup-box fixed inset-0 z-50 grid place-items-center p-5" id="modal-blush">
+
+        <a class="fixed inset-0 bg-[#49313d]/50 backdrop-blur-sm" href="#projects"></a>
+
+        <div class="relative z-10 w-full max-w-lg border border-[#edcfda] rounded-xl p-9 bg-[#fffaf8] shadow-2xl">
+            <a class="absolute right-4 top-2.5 text-3xl text-[#A85F7C]" href="#projects">×</a>
+            <p class="text-xs tracking-widest uppercase text-[#A85F7C]">KEEPSAKE NO. 03 · DATABASE</p>
+            <h2 class="font-heading italic text-3xl text-[#A85F7C] my-2">Blush &amp; Bloom</h2>
+
+            <p class="text-xs leading-relaxed text-[#806d76] mb-4">
+                An online shopping database management project. Its purpose is to organize boutique information such as products, customers, and orders. 
+            </p>
+
+            <div class="flex gap-5 py-3 border-t border-[#EED8E0] text-xs">
+                <strong class="w-20 text-[#A85F7C] uppercase font-normal">My role</strong>
+                <span>Student database designer</span>
+            </div>
+
+            <div class="flex gap-5 py-3 border-t border-[#EED8E0] text-xs">
+                <strong class="w-20 text-[#A85F7C] uppercase font-normal">Tools</strong>
+                <span>Microsoft Access and relational database concepts</span>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

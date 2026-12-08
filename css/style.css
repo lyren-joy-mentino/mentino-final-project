@@ -1,0 +1,259 @@
+/* Fonts: Symphony, Burgues Script, and Sanchez */
+@import url('https://fonts.googleapis.com/css2?family=Sanchez:ital@0;1&display=swap');
+
+@font-face {
+    font-family: "Cotillion";
+    src: url('../Cotillio.ttf') format("truetype");
+}
+
+@font-face {
+    font-family: "Mariana";
+    src: url('../Mariana Oghawa.ttf') format("truetype");
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+    font-family: 'Sanchez';
+}
+
+.font-heading { font-family: 'Mariana'; }
+.font-script { font-family: 'Cotillion'; }
+
+
+/* Backgrounds */
+.plaid-bg {
+    background-color: #ffeef4;
+    background-image:
+        linear-gradient(180deg, rgba(255, 246, 249, 0.58), rgba(255, 238, 244, 0.65)),
+        url("../images/bg-pink-gingham.jpg");
+    background-size: cover, 480px 480px;
+}
+
+.heart-bg {
+    background-color: #fff2f6;
+    background-image:
+        linear-gradient(180deg, rgba(255, 250, 252, 0.35), rgba(255, 242, 246, 0.42)),
+        url("../images/bg-pink-heart.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.lilies-bg {
+    background-color: #fff6f9;
+    background-image:
+        linear-gradient(180deg, rgba(255, 248, 251, 0.52), rgba(255, 244, 248, 0.58)),
+        url("../images/bg-lilies-lace.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* 3-screen change */
+.gift-screen,
+.mirror-screen,
+.portfolio-page {
+    display: none;
+}
+
+#stage-gift:checked ~ .gift-screen {
+    display: flex;
+    animation: fadeIn 0.6s ease both;
+}
+
+#stage-mirror:checked ~ .gift-screen {
+    display: flex;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: 60;
+    pointer-events: none;
+    animation: giftFadeOut 1.15s ease forwards;
+}
+
+#stage-mirror:checked ~ .gift-screen .box-bow { animation: bowFloatUp 0.75s ease forwards; }
+#stage-mirror:checked ~ .gift-screen .box-lid { animation: lidLiftUp 0.85s ease 0.12s forwards; }
+#stage-mirror:checked ~ .gift-screen .gift-box { animation: boxDropDown 0.85s ease 0.12s forwards; }
+#stage-mirror:checked ~ .gift-screen .gift-hide { opacity: 0; transition: opacity 0.3s ease; }
+
+#stage-mirror:checked ~ .mirror-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    animation: fadeIn 0.9s ease 0.45s both;
+}
+
+#stage-portfolio:checked ~ .portfolio-page {
+    display: block;
+    animation: fadeIn 0.75s ease both;
+}
+
+@keyframes giftFadeOut { 0%, 62% { opacity: 1; } 100% { opacity: 0; visibility: hidden; } }
+@keyframes bowFloatUp { 0% { transform: translateX(-50%); opacity: 1; } 100% { transform: translate(-50%, -120px) rotate(18deg); opacity: 0; } }
+@keyframes lidLiftUp { 0% { transform: translate(0, 0); opacity: 1; } 100% { transform: translate(32px, -118px) rotate(18deg); opacity: 0; } }
+@keyframes boxDropDown { 0% { transform: translateY(18px); } 100% { transform: translateY(34px) scale(0.92); } }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes twinkle { 0%, 100% { transform: scale(0.85); opacity: 0.55; } 50% { transform: scale(1.2) rotate(14deg); opacity: 1; } }
+@keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+
+.float-slow { animation: floatSlow 4s ease-in-out infinite; }
+.hero-letter.float-slow:hover { animation-play-state: paused; }
+
+/* gift box */
+.gift-box {
+    position: relative;
+    width: 245px;
+    height: 190px;
+    transform: translateY(18px);
+    filter: drop-shadow(0 22px 20px rgba(159, 109, 124, 0.24));
+    transition: transform 0.5s ease;
+}
+.gift-stage:hover .gift-box { transform: translateY(12px) scale(1.02); }
+
+.box-bottom { position: absolute; left: 16px; right: 16px; bottom: 0; height: 145px; background: repeating-linear-gradient(90deg, #ffcad8 0 18px, #fff0f3 18px 36px); border: 1px solid #e9aabd; box-shadow: inset 0 0 0 5px #fff6f7; }
+
+.box-plaid { position: absolute; top: 0; left: 0; right: 0; bottom: 0; opacity: 0.65; background-image: linear-gradient(90deg, transparent 48%, #fff8 49%, #fff8 51%, transparent 52%), linear-gradient(transparent 48%, #fff8 49%, #fff8 51%, transparent 52%); background-size: 22px 22px; }
+
+.box-ribbon { position: absolute; left: calc(50% - 15px); top: 0; bottom: 0; width: 30px; background: linear-gradient(90deg, #d77e9c, #f4adc2, #e990ad); }
+
+.box-side { position: absolute; right: -12px; top: 12px; width: 14px; height: 132px; background: #e9a4b8; transform: skewY(-25deg); transform-origin: left; }
+
+.box-lid { position: absolute; left: 0; right: 0; top: 22px; height: 45px; background: #ffd7e1; border: 1px solid #e7a8ba; z-index: 3; }
+
+.box-bow { position: absolute; z-index: 5; top: -9px; left: 50%; width: 125px; height: 85px; transform: translateX(-50%); }
+
+.bow-loop { position: absolute; width: 54px; height: 40px; border: 9px solid #e88eaa; background: #f9b4c7; border-radius: 80% 20% 75% 25%; top: 14px; }
+
+.bow-left { left: 6px; transform: rotate(22deg); }
+
+.bow-right { right: 6px; transform: scaleX(-1) rotate(22deg); }
+
+.bow-knot { position: absolute; width: 24px; height: 24px; border-radius: 45%; background: #d97999; left: 51px; top: 26px; z-index: 2; }
+
+.bow-tail { position: absolute; top: 45px; width: 20px; height: 48px; background: linear-gradient(90deg, #e58aa6, #f6b4c7); clip-path: polygon(0 0, 100% 0, 85% 100%, 50% 78%, 15% 100%); z-index: -1; }
+
+.tail-left { left: 34px; transform: rotate(15deg); }
+
+.tail-right { right: 32px; transform: rotate(-14deg); }
+
+.sparkle { animation: twinkle 2.4s ease-in-out infinite; }
+
+.s2 { animation-delay: 0.7s; }
+
+.s3 { animation-delay: 1.2s; }
+
+/* mirror, envelope */
+.mirror-frame { border-radius: 50% 50% 43% 43%; background: linear-gradient(135deg, #f8c7d5, #d98aa4); }
+.mirror-glass { border-radius: 50% 50% 43% 43%; }
+
+.hero-letter { perspective: 1200px; }
+.letter-photo-card {
+    opacity: 0;
+    height: 220px;
+    overflow: hidden;
+    transform: translateY(15px) scale(0.92);
+    transition: transform 0.65s ease, opacity 0.45s ease;
+    z-index: 2;
+}
+.letter-pocket {
+    z-index: 4;
+    background:
+        linear-gradient(148deg, transparent 49.4%, rgba(255, 250, 248, 0.97) 50%),
+        linear-gradient(212deg, transparent 49.4%, rgba(255, 241, 245, 0.98) 50%),
+        linear-gradient(180deg, rgba(255, 232, 240, 0.75), rgba(255, 241, 245, 0.85)),
+        url("../images/bg-pink-gingham.jpg") center / 340px;
+}
+.letter-flap {
+    z-index: 5;
+    clip-path: polygon(0 0, 100% 0, 50% 92%);
+    transform-origin: top center;
+    transition: transform 0.6s ease;
+}
+.hero-letter:hover .letter-flap { transform: rotateX(175deg); z-index: 1; }
+.hero-letter:hover .letter-bow,
+.hero-letter:hover .letter-hint { opacity: 0; }
+.hero-letter:hover .letter-photo-card {
+    height: auto;
+    overflow: visible;
+    opacity: 1;
+    transform: translateY(-310px) scale(1.03);
+    z-index: 30;
+}
+
+/*folder */
+.folder-page {
+    transition: transform 0.55s ease, box-shadow 0.55s ease;
+}
+
+.keepsake-folder:hover .folder-page {
+    transform: translateY(-115px) scale(1.03);
+    box-shadow: 0 20px 45px rgba(168, 95, 124, 0.25);
+}
+
+/* card flip */
+.dropcap::first-letter {
+    float: left;
+    font-family: 'Cotillion';
+    font-size: 54px;
+    line-height: 0.8;
+    color: #A85F7C;
+    padding: 7px 10px 0 0;
+}
+
+.vanity-card { perspective: 1100px; }
+.vanity-flipper { transform-style: preserve-3d; transition: transform 0.7s ease; }
+.vanity-card:hover .vanity-flipper { transform: rotateY(180deg); }
+.vanity-front, .vanity-back { backface-visibility: hidden; }
+.vanity-back { transform: rotateY(180deg); }
+
+.contact-envelope {
+    outline: 1px solid #f2e3e8;
+    outline-offset: 8px;
+    background: repeating-linear-gradient(135deg, #fffaf8 0 18px, #fff5f7 18px 36px);
+}
+
+.popup-box { opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 0.35s ease; }
+.popup-box:target { opacity: 1; visibility: visible; pointer-events: auto; }
+
+/* Mobile menu toggle */
+@media (max-width: 767px) {
+    #nav-toggle:checked ~ header .nav-links { display: flex; }
+}
+
+/* flowers */
+.flower-bloom {
+    transition: transform 0.45s ease;
+}
+
+.flower-bloom:hover {
+    transform: translateY(-14px) scale(1.03);
+    z-index: 30;
+}
+
+.basket-weave {
+    background-color: #f2d5c4;
+    background-image:
+        repeating-linear-gradient(
+            90deg,
+            rgba(214, 169, 145, 0.28) 0px,
+            rgba(214, 169, 145, 0.28) 14px,
+            transparent 14px,
+            transparent 28px
+        ),
+        repeating-linear-gradient(
+            0deg,
+            rgba(255, 250, 245, 0.35) 0px,
+            rgba(255, 250, 245, 0.35) 10px,
+            rgba(205, 157, 132, 0.18) 10px,
+            rgba(205, 157, 132, 0.18) 20px
+        );
+}
